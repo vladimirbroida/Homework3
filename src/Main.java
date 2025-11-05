@@ -83,8 +83,8 @@ public class Main {
         short weightLossDay2 = 500;
         int daysNeeded1 = weightLoss / weigtLossDay1;
         int daysNeeded2 = weightLoss / weightLossDay2;
-        float daysNeededAV = (daysNeeded1 + daysNeeded2) / 2F;
-        System.out.println("При 250 грамм в день " + daysNeeded1 + " дней. При 500 граммах в день " + daysNeeded2 + "дней. В среднем " + daysNeededAV + " дней");
+        float daysNeededAverage = (daysNeeded1 + daysNeeded2) / 2F;
+        System.out.println("При 250 грамм в день " + daysNeeded1 + " дней. При 500 граммах в день " + daysNeeded2 + "дней. В среднем " + daysNeededAverage + " дней");
 
         //задача 8
         int mashaWage = 67760;
